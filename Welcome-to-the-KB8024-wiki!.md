@@ -3,7 +3,7 @@ Congratulations! Your curiosity does credit to you. You will now be enlightened 
 Event I
 24/02/17-28/02/17
 
-Not understanding the subtitles of sklearn, I naively assumed that LinearSVC should be equivalent, if not identical to SVC( kernel = 'linear'). Little did I know the devious plot that awaits enthused yet noobish bioinformatician. I therefore spent the above mentioned time 'bashing' my head (appreciate the pun, sir!) before divine inspiration rescued me. As always, the devil lies in the details friends.
+Not understanding the subtitles of sklearn, I naively assumed that LinearSVC should be equivalent, if not identical to SVC( kernel = 'linear'). Little did I know the devious plot that awaits enthused yet noobish bioinformaticians. I therefore spent the above mentioned time 'bashing' my head (appreciate the pun, sir!) before divine inspiration rescued me. As always, the devil lies in the details friends.
 
 Incident B
 21:55 27/02/17
