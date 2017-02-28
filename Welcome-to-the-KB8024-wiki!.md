@@ -1,4 +1,4 @@
-Congratulations! Your curiosity does credit to you. You will now be enlightened with the gory truth behind data science.
+Congratulations! Your curiosity does credit to you. You will now be enlightened with the gory truth behind this marvelous accomplishment.
 
 Event I
 24/02/17-28/02/17
