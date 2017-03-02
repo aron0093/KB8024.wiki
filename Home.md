@@ -1,4 +1,4 @@
-
+Welcome to the KB8024 wiki!
 
 Congratulations! Your curiosity does credit to you. You will now be enlightened with the gory truth behind this marvelous accomplishment.
 
