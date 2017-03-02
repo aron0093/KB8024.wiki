@@ -7,7 +7,7 @@ Event I
 
 Not understanding the subtitles of sklearn, I naively assumed that LinearSVC should be equivalent, if not identical to SVC( kernel = 'linear'). Little did I know the devious plot that awaits enthused yet noobish bioinformaticians. I therefore spent the above mentioned time 'bashing' my head (appreciate the pun, sir!) before divine inspiration rescued me. As always, the devil lies in the details friends.
 
-Incident B
+Incident A
 21:55 27/02/17
 
 I accidentally overwrote 5 hours of work. In absolute frustration I drank an entire bottle of wine. Subsequently I made a commit advertising my monumental mistake with the following message, 
@@ -15,3 +15,13 @@ I accidentally overwrote 5 hours of work. In absolute frustration I drank an ent
 "I accidently overwrote 5 fucking hours of work and had to retype everything. That bottle of wine I have been saving up is gonna go in bonkerland today. FUCKKKK!!!!!!"
 
 I am recording this for posterity so that the world may remember that there was once a boy who didn't pay attention to his GitHub tutorial!
+
+Incident B
+18:55 01/03/17
+The first one is simple. psiblast apparently can't take in a fasta file containing many many proteins. Good realisation to have after hogging all the computers (see pssm_gen.py, Im kinda proud) for the entire night. 
+
+There is another. Github is a really useful tool. I ************************* and then I had to ********************. But it all worked out in the end.
+
+Incident C
+19:30 02/03/17
+I really outdid myself today. Having spent 1.5 hours finding a bug that didn't exist I felt amazed at both the tenacity and the stupidity of it all. Don't give up.
