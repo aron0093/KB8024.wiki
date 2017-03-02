@@ -18,10 +18,12 @@ I am recording this for posterity so that the world may remember that there was 
 
 Incident B
 18:55 01/03/17
+
 The first one is simple. psiblast apparently can't take in a fasta file containing many many proteins. Good realisation to have after hogging all the computers (see pssm_gen.py, Im kinda proud) for the entire night. 
 
 There is another. Github is a really useful tool. I ************************* and then I had to ********************. But it all worked out in the end.
 
 Incident C
 19:30 02/03/17
+
 I really outdid myself today. Having spent 1.5 hours finding a bug that didn't exist I felt amazed at both the tenacity and the stupidity of it all. Don't give up.
