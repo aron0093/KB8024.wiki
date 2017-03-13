@@ -27,3 +27,8 @@ Incident C
 19:30 02/03/17
 
 I really outdid myself today. Having spent 1.5 hours finding a bug that didn't exist I felt amazed at both the tenacity and the stupidity of it all. Don't give up.
+
+Incident D
+04:25 13/03/17
+
+I made the fabulous decision of spending the night at the lab. After toiling all day and nearly completing my models, I embarked on creating a script to accept a fasta file with multiple proteins, run psiblast on them and give predictions. I struggled a lot with the subprocess module though I made it. It is then I encountered an error that just wouldn't go away. I couldn't apply regex to my pandas series inside a function. After cycling through many variants of the same command, I realised I was missing the inplace argument. Truly a face palm moment for the ages.
